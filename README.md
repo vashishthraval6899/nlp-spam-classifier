@@ -30,7 +30,7 @@ nlp-spam-classifier/
 ├── Dockerfile
 │
 ├── artifacts/            # Saved model + vectorizer
-├── data/                 # Dataset (optional)
+├── data/                 # Dataset
 └── README.md
 ```
 
