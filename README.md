@@ -145,4 +145,4 @@ docker run -p 5000:5000 nlp-app
 
 ## 👨‍💻 Author
 
-Your Name
+Vashishth Raval
